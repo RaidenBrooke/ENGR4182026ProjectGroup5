@@ -21,5 +21,7 @@ Make sure you have Python installed along with the required libraries:
 ```bash
 pip install -r requirements.txt
 
+---
+
 ### Link to report doc
 https://docs.google.com/document/d/19D8eGMA9bSPG9ARcwEG8Q4oaDtF0_zOr2u4RVU2RZFM/edit?usp=sharing
