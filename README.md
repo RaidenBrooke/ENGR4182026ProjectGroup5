@@ -37,7 +37,7 @@ Developed for **ENGR 418: Applied Machine Learning for Engineers** at the Univer
 | :--- | :---: | :---: | :---: | :---: |
 | **Mean Baseline** | 235.10 | 0.000 | 235.10 | 0.000 |
 | **Linear Regression** | 161.99 | 0.525 | 135.29 | 0.669 |
-| **Random Forest** | **48.77** | **0.957** | **24.27** | **0.989**[cite: 3] |
+| **Random Forest** | **48.77** | **0.957** | **24.27** | **0.989** |
 
 ### 2. Late-Stage Capped RUL ($\le 150\text{ h}$ Window)
 - **Random Forest:** Maintained high accuracy near failure with $R^2 \ge 0.944$ across all final-hour windows (150 h, 120 h, and 80 h), achieving an RMSE as low as **3.22 h** (Bearing 3) and **1.85 h** (Bearing 4).
