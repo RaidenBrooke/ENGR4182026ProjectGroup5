@@ -42,11 +42,3 @@ Developed for **ENGR 418: Applied Machine Learning for Engineers** at the Univer
 ### 2. Late-Stage Capped RUL ($\le 150\text{ h}$ Window)
 - **Random Forest:** Maintained high accuracy near failure with $R^2 \ge 0.944$ across all final-hour windows (150 h, 120 h, and 80 h), achieving an RMSE as low as **3.22 h** (Bearing 3) and **1.85 h** (Bearing 4).
 - **Cross-Bearing Generalization:** When tested on an unseen bearing (capped at 150 h), Random Forest achieved $R^2 = 0.721$ ($\text{RMSE} = 20.49\text{ h}$) for $B3 \rightarrow B4$ and $R^2 = 0.499$ ($\text{RMSE} = 27.44\text{ h}$) for $B4 \rightarrow B3$, demonstrating viability as an early-warning indicator rather than a long-range life estimator.
-
----
-
-## Getting Started & Usage Instructions
-
-### Prerequisites
-Make sure you have Python installed along with the required libraries:
-```bash pip install -r requirements.txt
