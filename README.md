@@ -25,7 +25,7 @@ Developed for **ENGR 418: Applied Machine Learning for Engineers** at the Univer
 ## Methodology & Modeling
 1. **Feature Extraction:** Extracted Root Mean Square (RMS) and excess kurtosis from two accelerometers per failed bearing (Channels 5 & 6 for Bearing 3; Channels 7 & 8 for Bearing 4).
 2. ****Preprocessing:** Applied a natural log transformation to RMS ($\ln(\text{RMS})$), smoothed features using a 5-snapshot rolling mean, and standardized inputs via `StandardScaler`.
-3. **Target Formulation:** Evaluated both **uncapped RUL** ($0$ to $827.6\text{ h}$) and **capped RUL** ($\min(t_{\text{end}} - t_i, 150\text{ h})$) to isolate late-stage degradation.
+3. **Target Formulation:** Evaluated both uncapped RUL and capped RUL to isolate late-stage degradation.
 4. **Models & Validation:** Compared a mean baseline, `LinearRegression()`, and `RandomForestRegressor(n_estimators=200, random_state=42)` using 5-fold shuffled cross-validation and cross-bearing generalization tests (training on Bearing 3, testing on Bearing 4, and vice versa).
 
 ---
